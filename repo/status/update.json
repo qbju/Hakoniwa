@@ -1,0 +1,39 @@
+{
+  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
+  "antiFeatures": {},
+  "apksigner": "/usr/local/lib/android/sdk/build-tools/37.0.0/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/hostedtoolcache/Python/3.12.16/x64/bin/fdroid update",
+    "--pretty",
+    "--use-date-from-apk"
+  ],
+  "disabled": [],
+  "endTimestamp": 1796457223550,
+  "failedBuilds": {},
+  "jarsigner": "/usr/bin/jarsigner",
+  "keytool": "/usr/bin/keytool",
+  "needsUpdate": [
+    "bot.h6e.yggchat",
+    "io.github.qbju.hakoniwa"
+  ],
+  "noPackages": [
+    "bot.h6e.yggchat",
+    "io.github.qbju.hakoniwa"
+  ],
+  "noUpdateCheck": [
+    "bot.h6e.yggchat",
+    "io.github.qbju.hakoniwa"
+  ],
+  "stages": {
+    "delete_disabled_builds": 1796457218859,
+    "index.make repo": 1796457220817,
+    "prepare_apps repo": 1796457220381,
+    "process_apks": 1796457218859,
+    "read_added_date_from_all_apks": 1796457220381,
+    "remove_apks": 1796457220380,
+    "scan_repo_files": 1796457220380
+  },
+  "startTimestamp": 1796457218000,
+  "subcommand": "update"
+}
